@@ -1,0 +1,34 @@
+CONVERTIGATO
+Copyright (c) 2026 bee-17
+
+Es software libre: puedes usarlo, estudiarlo, modificarlo y compartirlo según la
+GNU Affero General Public License, versión 3 (AGPL-3.0), que está en LICENSE.txt.
+Se ofrece sin ninguna garantía.
+Código fuente de cada versión: https://github.com/bee-17/convertigato/releases
+
+El nombre "Convertigato" y su icono identifican a la versión original. Si publicas
+una versión modificada, ponle otro nombre y otro icono.
+
+LO QUE VA DENTRO
+Cada pieza es de sus autores. Los textos de sus licencias están en esta carpeta.
+
+- PyMuPDF 1.28.2 y MuPDF, de Artifex. AGPL-3.0.
+  Código fuente: https://pypi.org/project/PyMuPDF/1.28.2/#files
+- LibreOffice 26.2.7.3, de The Document Foundation y sus colaboradores. MPL-2.0 y otras.
+  Es la versión oficial, sin cambios en sus programas; solo se quitaron archivos que
+  no hacen falta para convertir. Sus licencias están en office/LICENSE.html y office/NOTICE.
+  Código fuente: https://downloadarchive.documentfoundation.org/libreoffice/old/26.2.7.3/src/
+- libheif y libde265, dentro de pi-heif 1.4.0. LGPL-3.0.
+  Código fuente: https://github.com/strukturag/libheif y https://github.com/strukturag/libde265
+- BiRefNet (MIT), ISNet (Apache-2.0) y SAM 2.1, de Meta (Apache-2.0).
+- ONNX Runtime y DirectML, de Microsoft. OpenCV (Apache-2.0).
+- Python, NumPy, Pillow, lxml, python-docx, python-pptx, XlsxWriter, pywebview, proxy_tools (MIT),
+  pythonnet, PyWinRT, PyInstaller y la letra Fredoka (SIL OFL).
+
+
+ENGLISH
+Convertigato is free software under the GNU AGPL-3.0 (see LICENSE.txt), with no
+warranty. Source code: https://github.com/bee-17/convertigato/releases
+The name "Convertigato" and its icon identify the original version: please give
+modified versions another name and icon. Everything else inside belongs to its
+authors; their licences are in this folder and in the office folder.

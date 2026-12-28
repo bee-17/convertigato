@@ -18,7 +18,17 @@ TEXTS = {
         "nav_tools": "Herramientas", "nav_inside": "Por dentro",
         "h1": "Tus archivos, como los necesitas, sin salir de tu PC",
         "lead": "Convertigato es una app para Windows. Calicó, la gatita de la caja, recibe tus documentos y fotos y te los devuelve convertidos, ordenados o firmados.",
-        "soon": "La descarga llega más adelante.",
+        "get": "Descargar para Windows", "how": "Ver los pasos", "nav_get": "Descargar",
+        "size": "Gratis · .zip de 670 MB · Windows 10 y 11 de 64 bits",
+        "down_title": "Cómo descargarlo", "down_lead": "No se instala: es una carpeta que abres y listo. Ya trae todo lo que necesita para trabajar sin internet.",
+        "down_steps": [("Descarga el .zip", "Pesa 670 MB porque lleva dentro sus modelos y la parte que entiende Word, PowerPoint y Excel."),
+            ("Extrae la carpeta", "Clic derecho en Convertigato.zip y «Extraer todo». Necesitas unos 2 GB libres. No lo abras desde dentro del .zip."),
+            ("Abre Convertigato.exe", "Está dentro de la carpeta, junto a la carita de Calicó. La primera vez puede tardar un poquito."),
+            ("Si Windows pregunta", "Puede decir «Windows protegió su PC», porque la app no tiene firma digital. Si la bajaste de aquí, toca «Más información» y «Ejecutar de todas formas».")],
+        "down_more": [("¿Y si Windows no me deja abrirla?", "Algunas PC con Windows 11 tienen activado el Control inteligente de aplicaciones, que bloquea programas sin firma. En ese caso la app no abrirá. No te recomiendo apagar esa protección solo por esto."),
+            ("¿Cómo la tengo a mano?", "Clic derecho en Convertigato.exe, «Mostrar más opciones», «Enviar a» y «Escritorio». En Ajustes también puedes poner a Calicó en el escritorio o en el clic derecho de Windows."),
+            ("¿Cómo la actualizo o la quito?", "Para actualizar, descarga el .zip nuevo y reemplaza la carpeta; tus preferencias se quedan. Para quitarla, apaga en Ajustes el clic derecho y el inicio con la PC, cierra la app y borra la carpeta. Tus archivos convertidos no se tocan."),
+            ("¿Algo no funciona?", "<a href=\"https://forms.gle/Mt98GQeuzUczXLnV8\">Cuéntamelo en este formulario</a>. Ayuda mucho saber qué archivo era y qué botón usaste.")],
         "hint": "Pruébalo: las opciones son las mismas de la app según el tipo de archivo. Aquí el trabajo es simulado y no se sube nada.",
         "tools_title": "17 cosas que sabe hacer", "tools_lead": "Siempre guarda una copia nueva. Tu archivo original no se toca.",
         "groups": [
@@ -39,14 +49,14 @@ TEXTS = {
             ("Recetas: varios pasos en un botón", "«Entregar lab» une los archivos, los comprime y los numera de una vez. Puedes crear las tuyas. Se comprime antes de escribir encima, para que los números queden nítidos."),
             ("Calicó en el escritorio", "Es una ventana transparente que recibe archivos arrastrados y los devuelve igual: tomas la hoja terminada y la sueltas en un correo o una carpeta. También aparece en el clic derecho de Windows."),
             ("Una cola que no se traba", "Las conversiones corren aparte de la ventana. Si un archivo falla, los demás siguen y Calicó te dice qué pasó."),
-            ("Pruebas", "177 pruebas automáticas, más recorridos completos en la app ya armada antes de cada versión."),
+            ("Pruebas", "178 pruebas automáticas, más recorridos completos en la app ya armada antes de cada versión."),
         ],
         "private_title": "Tus archivos se quedan contigo",
         "private_text": "<p>Convertigato no sube tus documentos a ninguna parte y funciona sin conexión. Los modelos para fotos y la lectura de texto también trabajan en tu computadora.</p><p>«Tapar datos» no pone un rectángulo encima: elimina esa parte del archivo para que no se pueda copiar.</p>",
         "limits_title": "Lo que conviene saber",
-        "limits": ["Es solo para Windows 10 y 11 de 64 bits, y pesa bastante porque lleva sus modelos dentro.", "La firma es una imagen. No reemplaza a una firma digital con certificado.", "De un documento escaneado recupera el texto, pero no siempre las negritas ni las imágenes.", "Un PDF con un diseño muy cargado puede necesitar retoques en Word."],
+        "limits": ["Es solo para Windows 10 y 11 de 64 bits, y pesa bastante porque lleva sus modelos dentro. Quitar fondos va mejor con 8 GB de memoria o más.", "La firma es una imagen. No reemplaza a una firma digital con certificado.", "De un documento escaneado recupera el texto, pero no siempre las negritas ni las imágenes.", "Un PDF con un diseño muy cargado puede necesitar retoques en Word."],
         "photos": f'Fotos de ejemplo de Wikimedia Commons, con licencia CC0: <a href="{CAT}">gata</a> y <a href="{COFFEE}">café con galletas</a>. La foto de la hoja es una simulación.',
-        "rights": "BiRefNet, SAM 2.1, ISNet, PyMuPDF, LibreOffice y OpenCV pertenecen a sus autores.",
+        "rights": "BiRefNet, SAM 2.1, ISNet, PyMuPDF, LibreOffice y OpenCV pertenecen a sus autores. Convertigato es <a href=\"https://github.com/bee-17/convertigato\">código abierto</a>, con licencia AGPL-3.0.",
     },
     "en": {
         "path": "en/", "root": "../", "other": "es", "other_path": "../", "other_name": "Español",
@@ -55,7 +65,17 @@ TEXTS = {
         "nav_tools": "Tools", "nav_inside": "Under the hood",
         "h1": "Your files, the way you need them, without leaving your PC",
         "lead": "Convertigato is a Windows app. Calico, the cat in the box, takes your documents and photos and gives them back converted, sorted or signed.",
-        "soon": "The download is coming later.",
+        "get": "Download for Windows", "how": "See the steps", "nav_get": "Download",
+        "size": "Free · 670 MB .zip · 64-bit Windows 10 and 11",
+        "down_title": "How to download it", "down_lead": "Nothing to install: it's a folder you open and that's it. It already has everything it needs to work offline.",
+        "down_steps": [("Download the .zip", "It's 670 MB because it carries its models and the part that understands Word, PowerPoint and Excel."),
+            ("Extract the folder", "Right-click Convertigato.zip and choose “Extract all”. You need about 2 GB free. Don't open it from inside the .zip."),
+            ("Open Convertigato.exe", "It's inside the folder, with Calico's little face. The first time may take a moment."),
+            ("If Windows asks", "It may say “Windows protected your PC”, because the app has no digital signature. If you got it from here, choose “More info” and “Run anyway”.")],
+        "down_more": [("What if Windows won't let me open it?", "Some Windows 11 PCs have Smart App Control turned on, which blocks unsigned programs. In that case the app won't open. I don't recommend turning that protection off just for this."),
+            ("How do I keep it handy?", "Right-click Convertigato.exe, “Show more options”, “Send to” and “Desktop”. In Settings you can also put Calico on the desktop or in the Windows right-click menu."),
+            ("How do I update or remove it?", "To update, download the new .zip and replace the folder; your preferences stay. To remove it, turn off the right-click menu and startup in Settings, close the app and delete the folder. Your converted files stay untouched."),
+            ("Something not working?", "<a href=\"https://forms.gle/Mt98GQeuzUczXLnV8\">Tell me in this form</a>. It helps to know which file it was and which button you used.")],
         "hint": "Try it: these are the app's own options for each type of file. Here the work is simulated and nothing is uploaded.",
         "tools_title": "17 things she can do", "tools_lead": "It always saves a new copy. Your original file stays untouched.",
         "groups": [
@@ -76,14 +96,14 @@ TEXTS = {
             ("Recipes: several steps in one button", "“Hand in lab” joins the files, compresses them and numbers them in one go. You can create your own. Compressing comes before writing on the pages, so the numbers stay sharp."),
             ("Calico on the desktop", "She's a transparent window that takes dragged files and gives them back the same way: grab the finished page and drop it into an email or a folder. She's also in the Windows right-click menu."),
             ("A queue that doesn't freeze", "Conversions run apart from the window. If one file fails, the rest carry on and Calico tells you what happened."),
-            ("Tests", "177 automated tests, plus full walkthroughs in the packaged app before each version."),
+            ("Tests", "178 automated tests, plus full walkthroughs in the packaged app before each version."),
         ],
         "private_title": "Your files stay with you",
         "private_text": "<p>Convertigato doesn't upload your documents anywhere and works offline. The photo models and text recognition run on your computer too.</p><p>“Hide data” doesn't place a rectangle on top: it removes that part of the file so it can't be copied.</p>",
         "limits_title": "Good to know",
-        "limits": ["It's only for 64-bit Windows 10 and 11, and it's heavy because it carries its models inside.", "The signature is an image. It doesn't replace a certified digital signature.", "From a scanned document it recovers the text, but not always bold type or images.", "A PDF with a very busy layout may need some touch-ups in Word."],
+        "limits": ["It's only for 64-bit Windows 10 and 11, and it's heavy because it carries its models inside. Removing backgrounds works best with 8 GB of memory or more.", "The signature is an image. It doesn't replace a certified digital signature.", "From a scanned document it recovers the text, but not always bold type or images.", "A PDF with a very busy layout may need some touch-ups in Word."],
         "photos": f'Sample photos from Wikimedia Commons, under a CC0 licence: <a href="{CAT}">cat</a> and <a href="{COFFEE}">coffee and cookies</a>. The photo of the page is a simulation.',
-        "rights": "BiRefNet, SAM 2.1, ISNet, PyMuPDF, LibreOffice and OpenCV belong to their authors.",
+        "rights": "BiRefNet, SAM 2.1, ISNet, PyMuPDF, LibreOffice and OpenCV belong to their authors. Convertigato is <a href=\"https://github.com/bee-17/convertigato\">open source</a>, under the AGPL-3.0.",
     },
 }
 
@@ -103,6 +123,8 @@ def main():
         ready["groups"] = "".join(f'\n    <h3 class="g">{name}</h3><ul class="tools">' + "".join(
             f'<li><svg viewBox="0 0 40 40" aria-hidden="true" style="background:{COLORS[key]}">{icons[key]}</svg><h4>{title}</h4><p>{text}</p></li>' for key, title, text in tools) + "</ul>" for name, tools in texts["groups"])
         ready["steps"] = "".join(f"\n    <div><dt>{name}</dt><dd>{text}</dd></div>" for name, text in texts["steps"])
+        ready["down_steps"] = "".join(f"<li><h3>{name}</h3><p>{text}</p></li>" for name, text in texts["down_steps"])
+        ready["down_more"] = "".join(f"<details><summary>{name}</summary><p>{text}</p></details>" for name, text in texts["down_more"])
         ready["limits"] = "".join(f"<li>{text}</li>" for text in texts["limits"])
         ready["shots"] = "".join(f'<figure><img src="{texts["root"]}img/{name}.webp" alt="{text}" loading="lazy"><figcaption>{text}</figcaption></figure>' for name, text in texts["shots"])
         folder = DOCS / texts["path"]

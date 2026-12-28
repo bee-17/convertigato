@@ -1,2 +1,2 @@
 """Convertigato: convierte documentos e imágenes sin salir de tu PC."""
-__version__ = "1.11.2"
+__version__ = "1.12.0"

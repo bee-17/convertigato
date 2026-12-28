@@ -172,3 +172,4 @@ header,main{max-width:990px}.full .stack{display:none}.peek img{cursor:zoom-in}
 #bare .look{height:160px}#bare .look img{max-height:160px}.two button{white-space:nowrap;font-size:14px}
 #brbrush .pills{flex-wrap:nowrap;gap:5px}#brbrush .pills span{padding-inline:11px}
 .files .bar h2{font-size:19px}.files .done{grid-template-columns:44px minmax(0,1fr)}.files .done .sheet{align-self:start}.files .done .tools{grid-column:2;margin:-4px 0 0 -4px}
+.source{display:block;padding:4px 0;background:none;border:0;color:inherit;font:inherit;text-decoration:underline;text-underline-offset:.2em;cursor:pointer}

@@ -1,5 +1,6 @@
 """Crea Convertigato/Convertigato.exe en dist/<versión>, o en la carpeta que se indique."""
 import importlib.metadata
+import importlib.util
 import shutil
 import sys
 import tempfile
@@ -21,12 +22,19 @@ with tempfile.TemporaryDirectory() as work:
 
 # Licencias de todo lo que va dentro, junto al programa.
 APP = TARGET / "Convertigato"
+for file in (APP / "_internal" / "cv2").glob("opencv_videoio_ffmpeg*.dll"):  # solo sirve para video
+    file.unlink()
 NOT_SHIPPED = {"pip", "setuptools", "pytest", "pluggy", "iniconfig", "pygments", "colorama", "packaging", "pefile", "altgraph",
                "pyinstaller-hooks-contrib", "pywin32-ctypes"}
+shutil.copy(ROOT / "tools" / "Convertigato.exe.config", APP)
 (APP / "licencias").mkdir(exist_ok=True)
+shutil.copy(ROOT / "LICENSE", APP / "LICENSE.txt")
+shutil.copy(ROOT / "tools" / "creditos.txt", APP / "licencias" / "LEEME.txt")
 shutil.copy(Path(sys.base_prefix) / "LICENSE.txt", APP / "licencias" / "Python.txt")
 shutil.copy(ROOT / "web" / "fonts" / "OFL.txt", APP / "licencias" / "Fredoka.txt")
 (APP / "licencias" / "Modelos de recorte.txt").write_text("BiRefNet, de Peng Zheng y otros. Licencia MIT: https://github.com/ZhengPeng7/BiRefNet\nSAM 2.1, de Meta. Licencia Apache-2.0: https://github.com/facebookresearch/sam2\nISNet (DIS), de Xuebin Qin y otros. Licencia Apache-2.0: https://github.com/xuebinqin/DIS\n", "utf-8")
+for name in ("LICENSE", "ThirdPartyNotices.txt"):  # ONNX Runtime las trae en otro lugar
+    shutil.copy(Path(importlib.util.find_spec("onnxruntime").origin).parent / name, APP / "licencias" / f"onnxruntime-{Path(name).stem}.txt")
 for package in importlib.metadata.distributions():
     name = package.metadata["Name"]
     if name.lower() in NOT_SHIPPED:

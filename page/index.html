@@ -18,9 +18,9 @@
 <link rel="stylesheet" href="{root}page.css">
 </head>
 <body>
-<header class="top"><b><img src="{root}icon.ico" alt="">Convertigato</b><nav><a href="#tools">{nav_tools}</a><a href="#inside">{nav_inside}</a><a class="lang" href="{other_path}" lang="{other}" hreflang="{other}">{other_name}</a></nav></header>
+<header class="top"><b><img src="{root}icon.ico" alt="">Convertigato</b><nav><a href="#tools">{nav_tools}</a><a href="#download">{nav_get}</a><a href="#inside">{nav_inside}</a><a class="lang" href="{other_path}" lang="{other}" hreflang="{other}">{other_name}</a></nav></header>
 <main>
-  <section class="hero"><h1>{h1}</h1><div><p>{lead}</p><p class="soon">{soon}</p></div></section>
+  <section class="hero"><h1>{h1}</h1><div><p>{lead}</p><p class="get"><a class="down" href="https://github.com/bee-17/convertigato/releases/latest/download/Convertigato.zip">{get}</a><a href="#download">{how}</a></p><p class="size">{size}</p></div></section>
   <div class="demo big" id="demo-calico"></div>
   <p class="hint">{hint}</p>
 
@@ -32,6 +32,12 @@
   <section class="shots"><h2>{shots_title}</h2><div>{shots}</div></section>
 
   <section id="inside"><h2>{inside}</h2><p class="lead">{inside_lead}</p><dl>{steps}</dl></section>
+
+  <section id="download"><h2>{down_title}</h2><p class="lead">{down_lead}</p>
+    <ol class="steps">{down_steps}</ol>
+    <p class="get"><a class="down" href="https://github.com/bee-17/convertigato/releases/latest/download/Convertigato.zip">{get}</a><span>{size}</span></p>
+    <div class="ask">{down_more}</div>
+  </section>
 
   <section class="facts"><div><h2>{private_title}</h2>{private_text}</div><div><h2>{limits_title}</h2><ul>{limits}</ul></div></section>
 </main>

@@ -4,6 +4,7 @@ import math
 import os
 import re
 import subprocess
+import sys
 import tempfile
 import time
 import winreg
@@ -41,7 +42,7 @@ class Failed(Exception):
 
 
 def program():
-    places = [os.environ.get("CONVERTIGATO_OFFICE"), DATA / "office", Path(os.environ.get("ProgramFiles", "C:/Program Files")) / "LibreOffice"]
+    places = [os.environ.get("CONVERTIGATO_OFFICE"), Path(sys.executable).parent / "office", DATA / "office", Path(os.environ.get("ProgramFiles", "C:/Program Files")) / "LibreOffice"]
     for place in filter(None, places):
         file = Path(place) / "program" / "soffice.com"
         if file.is_file():

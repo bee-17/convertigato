@@ -120,3 +120,12 @@ def test_file_picker_filter_is_valid():
     """pywebview rechaza algunos signos en el nombre y entonces el botón no abre nada."""
     from webview.util import parse_file_type
     assert "*.docx" in parse_file_type(api.FILES)[1]
+
+
+def test_office_travels_next_to_the_program(tmp_path, monkeypatch):
+    file = tmp_path / "office" / "program" / "soffice.com"
+    file.parent.mkdir(parents=True)
+    file.touch()
+    monkeypatch.delenv("CONVERTIGATO_OFFICE", raising=False)
+    monkeypatch.setattr(office.sys, "executable", str(tmp_path / "Convertigato.exe"))
+    assert office.program() == file

@@ -1,0 +1,26 @@
+CONVERTIGATO
+
+1. Extrae la carpeta completa. No lo abras desde dentro del .zip.
+2. Entra a la carpeta y abre Convertigato.exe.
+3. Si Windows dice "Windows protegió su PC", es porque la app no tiene firma digital.
+   Si la bajaste de github.com/bee-17/convertigato, toca "Más información" y luego
+   "Ejecutar de todas formas".
+
+No muevas Convertigato.exe solo: necesita las carpetas que lo acompañan.
+Si quieres tenerlo a mano: clic derecho, Mostrar más opciones, Enviar a, Escritorio.
+
+Para quitarlo: en Ajustes apaga el clic derecho y el inicio con la PC, cierra la app y
+borra esta carpeta. Tus preferencias están en %LOCALAPPDATA%\Convertigato; también la
+puedes borrar. Tus archivos convertidos no se tocan.
+
+Funciona en Windows 10 y 11 de 64 bits, sin internet.
+
+
+ENGLISH
+1. Extract the whole folder. Don't open it from inside the .zip.
+2. Open Convertigato.exe.
+3. If "Windows protected your PC" appears, it's because the app has no digital signature.
+   If you got it from github.com/bee-17/convertigato, choose "More info", then "Run anyway".
+
+To remove it: in Settings turn off the right-click menu and startup, close the app and
+delete this folder. Preferences are in %LOCALAPPDATA%\Convertigato.

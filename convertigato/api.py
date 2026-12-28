@@ -368,6 +368,9 @@ class Api:
         self._save()
         return True
 
+    def open_source(self):
+        os.startfile("https://github.com/bee-17/convertigato")
+
     def choose_folder(self):
         chosen = self._window.create_file_dialog(webview.FileDialog.FOLDER)
         if chosen:

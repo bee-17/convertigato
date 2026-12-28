@@ -6,7 +6,14 @@ App de escritorio para Windows que convierte, ordena y limpia documentos y fotos
 
 ![Convertigato con un PDF convertido a Word y una foto en espera](docs/img/app-es.webp)
 
-La descarga del programa llega más adelante.
+## Descargar
+
+1. Baja **[Convertigato.zip](https://github.com/bee-17/convertigato/releases/latest/download/Convertigato.zip)** (670 MB).
+2. Extrae la carpeta completa. Necesitas unos 2 GB libres.
+3. Abre `Convertigato.exe`. No se instala y funciona sin internet.
+4. Si aparece «Windows protegió su PC», es porque la app no tiene firma digital: toca «Más información» y «Ejecutar de todas formas». Con el Control inteligente de aplicaciones de Windows 11 activado puede que no abra.
+
+Funciona en Windows 10 y 11 de 64 bits. ¿Algo falló? [Cuéntamelo en este formulario](https://forms.gle/Mt98GQeuzUczXLnV8).
 
 ## Qué hace
 
@@ -50,10 +57,12 @@ python -m venv .venv
 .venv\Scripts\python tools\build_page.py
 ```
 
-`tools/make_office.py` prepara la copia recortada de LibreOffice y `tools/build_exe.py` arma el programa. `tools/build_page.py` crea `docs/` a partir de `page/`.
+`tools/make_office.py` prepara la copia recortada de LibreOffice y `tools/build_exe.py` arma el programa. `tools/make_release.py` junta todo en el .zip de descarga. `tools/build_page.py` crea `docs/` a partir de `page/`.
 
 La firma que coloca es una imagen: no reemplaza a una firma digital con certificado.
 
 ## Licencia
 
-© 2026 bee-17. Todos los derechos reservados; mira [LICENSE](LICENSE). PyMuPDF, LibreOffice, OpenCV, BiRefNet, ISNet, SAM 2.1 y las demás piezas conservan sus licencias.
+Copyright © 2026 bee-17. Es software libre con licencia [AGPL-3.0](LICENSE): puedes usarlo, modificarlo y compartirlo si mantienes los créditos y compartes también el código. Se ofrece sin garantía.
+
+El nombre «Convertigato» y su icono identifican a la versión original: si publicas una modificada, ponle los tuyos. PyMuPDF, LibreOffice, OpenCV, BiRefNet, ISNet, SAM 2.1 y las demás piezas conservan sus licencias; están en [tools/creditos.txt](tools/creditos.txt).
