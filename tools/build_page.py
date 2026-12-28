@@ -28,7 +28,7 @@ TEXTS = {
         "down_more": [("¿Y si Windows no me deja abrirla?", "Algunas PC con Windows 11 tienen activado el Control inteligente de aplicaciones, que bloquea programas sin firma. En ese caso la app no abrirá. No te recomiendo apagar esa protección solo por esto."),
             ("¿Cómo la tengo a mano?", "Clic derecho en Convertigato.exe, «Mostrar más opciones», «Enviar a» y «Escritorio». En Ajustes también puedes poner a Calicó en el escritorio o en el clic derecho de Windows."),
             ("¿Cómo la actualizo o la quito?", "Para actualizar, descarga el .zip nuevo y reemplaza la carpeta; tus preferencias se quedan. Para quitarla, apaga en Ajustes el clic derecho y el inicio con la PC, cierra la app y borra la carpeta. Tus archivos convertidos no se tocan."),
-            ("¿Algo no funciona?", "<a href=\"https://forms.gle/Mt98GQeuzUczXLnV8\">Cuéntamelo en este formulario</a>. Ayuda mucho saber qué archivo era y qué botón usaste.")],
+            ("¿Algo no funciona?", "<a href=\"https://forms.gle/2DyTzfV9kDDiGjCM6\">Cuéntamelo en este formulario</a>. Ayuda mucho saber qué archivo era y qué botón usaste.")],
         "hint": "Pruébalo: las opciones son las mismas de la app según el tipo de archivo. Aquí el trabajo es simulado y no se sube nada.",
         "tools_title": "17 cosas que sabe hacer", "tools_lead": "Siempre guarda una copia nueva. Tu archivo original no se toca.",
         "groups": [
@@ -75,7 +75,7 @@ TEXTS = {
         "down_more": [("What if Windows won't let me open it?", "Some Windows 11 PCs have Smart App Control turned on, which blocks unsigned programs. In that case the app won't open. I don't recommend turning that protection off just for this."),
             ("How do I keep it handy?", "Right-click Convertigato.exe, “Show more options”, “Send to” and “Desktop”. In Settings you can also put Calico on the desktop or in the Windows right-click menu."),
             ("How do I update or remove it?", "To update, download the new .zip and replace the folder; your preferences stay. To remove it, turn off the right-click menu and startup in Settings, close the app and delete the folder. Your converted files stay untouched."),
-            ("Something not working?", "<a href=\"https://forms.gle/Mt98GQeuzUczXLnV8\">Tell me in this form</a>. It helps to know which file it was and which button you used.")],
+            ("Something not working?", "<a href=\"https://forms.gle/2DyTzfV9kDDiGjCM6\">Tell me in this form</a>. It helps to know which file it was and which button you used.")],
         "hint": "Try it: these are the app's own options for each type of file. Here the work is simulated and nothing is uploaded.",
         "tools_title": "17 things she can do", "tools_lead": "It always saves a new copy. Your original file stays untouched.",
         "groups": [

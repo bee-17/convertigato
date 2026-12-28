@@ -368,6 +368,9 @@ class Api:
         self._save()
         return True
 
+    def open_help(self):
+        os.startfile("https://forms.gle/2DyTzfV9kDDiGjCM6")
+
     def open_source(self):
         os.startfile("https://github.com/bee-17/convertigato")
 

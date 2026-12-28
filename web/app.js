@@ -402,6 +402,7 @@ async function start() {
   settings = setup.settings;
   if (settings.cat) rename(TEXTS, settings.cat);
   $("version").textContent = `Convertigato ${setup.version}`;
+  $("help").onclick = () => api.open_help();
   $("source").onclick = () => api.open_source();
   drawTexts();
   dark.onchange = drawTheme;

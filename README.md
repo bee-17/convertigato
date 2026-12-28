@@ -13,7 +13,7 @@ App de escritorio para Windows que convierte, ordena y limpia documentos y fotos
 3. Abre `Convertigato.exe`. No se instala y funciona sin internet.
 4. Si aparece «Windows protegió su PC», es porque la app no tiene firma digital: toca «Más información» y «Ejecutar de todas formas». Con el Control inteligente de aplicaciones de Windows 11 activado puede que no abra.
 
-Funciona en Windows 10 y 11 de 64 bits. ¿Algo falló? [Cuéntamelo en este formulario](https://forms.gle/Mt98GQeuzUczXLnV8).
+Funciona en Windows 10 y 11 de 64 bits. ¿Algo falló? [Cuéntamelo en este formulario](https://forms.gle/2DyTzfV9kDDiGjCM6).
 
 ## Qué hace
 
