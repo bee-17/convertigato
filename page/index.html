@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<!-- Convertigato. © 2026 bee-17. -->
+<html lang="{lang}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title}</title>
+<meta name="description" content="{description}">
+<meta name="author" content="bee-17">
+<meta name="theme-color" content="#bfe5d3">
+<meta property="og:title" content="Convertigato">
+<meta property="og:description" content="{description}">
+<meta property="og:image" content="https://bee-17.github.io/convertigato/img/app-{lang}.webp">
+<link rel="canonical" href="https://bee-17.github.io/convertigato/{path}">
+<link rel="alternate" hreflang="es" href="https://bee-17.github.io/convertigato/">
+<link rel="alternate" hreflang="en" href="https://bee-17.github.io/convertigato/en/">
+<link rel="icon" href="{root}icon.ico">
+<link rel="stylesheet" href="{root}page.css">
+</head>
+<body>
+<header class="top"><b><img src="{root}icon.ico" alt="">Convertigato</b><nav><a href="#tools">{nav_tools}</a><a href="#inside">{nav_inside}</a><a class="lang" href="{other_path}" lang="{other}" hreflang="{other}">{other_name}</a></nav></header>
+<main>
+  <section class="hero"><h1>{h1}</h1><div><p>{lead}</p><p class="soon">{soon}</p></div></section>
+  <div class="demo big" id="demo-calico"></div>
+  <p class="hint">{hint}</p>
+
+  <section id="tools"><h2>{tools_title}</h2><p class="lead">{tools_lead}</p>{groups}</section>
+
+  <section class="split"><div><h2>{pick_title}</h2><p>{pick_text}</p></div><div class="demo" id="demo-objetos"></div></section>
+  <section class="split"><div><h2>{before_title}</h2><p>{before_text}</p></div><div class="demo" id="demo-antes"></div></section>
+
+  <section class="shots"><h2>{shots_title}</h2><div>{shots}</div></section>
+
+  <section id="inside"><h2>{inside}</h2><p class="lead">{inside_lead}</p><dl>{steps}</dl></section>
+
+  <section class="facts"><div><h2>{private_title}</h2>{private_text}</div><div><h2>{limits_title}</h2><ul>{limits}</ul></div></section>
+</main>
+<footer><p>{photos}</p><p>© 2026 bee-17. {rights}</p></footer>
+<script src="{root}demos.js"></script>
+</body>
+</html>
